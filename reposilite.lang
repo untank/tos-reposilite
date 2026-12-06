@@ -1,0 +1,207 @@
+[zh-cn]
+name = "Reposilite Maven 仓库"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite 是轻量开源的 Maven 仓库管理器，可以托管 releases、snapshots 和私有制品，支持 Maven、Gradle、SBT 等构建工具，数据保存在本地内嵌 SQLite 数据库中。它以单个非 root 容器运行，不需要外部数据库。"
+release_note = "首个 TOS 版本：基于 Docker Hub 官方镜像 dzikoysk/reposilite:3.6.8，单容器非 root（UID/GID 1000）运行，Web 界面使用宿主端口 18104，数据保存在 /Volume1/DockerAppData/reposilite/data。首次启动会生成随机管理 token 并保存在 initial_admin_password 文件中。Apache-2.0 源码：https://github.com/dzikoysk/reposilite。"
+important = "需要 DockerEngine（应用中心会自动安装）。首次启动会生成随机管理 token，写入 DockerAppData/reposilite/data/initial_admin_password。使用用户名 admin 和该文件中的密码登录，然后在 Console 执行 token-generate admin m 创建永久 token 并保存生成的密钥。之后如需停用初始 token，删除 initial_admin_password 并重启容器。界面为纯 HTTP，暴露公网前请使用 TLS。数据位于 DockerAppData/reposilite/data，请定期备份。上游采用 Apache-2.0，源码与许可证链接见本仓库。aarch64 包仅完成构建与静态校验，未做 ARM 实机测试。"
+
+[zh-hk]
+name = "Reposilite Maven 倉庫"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite 是輕量開源的 Maven 倉庫管理器，可以託管 releases、snapshots 和私有製品，支援 Maven、Gradle、SBT 等建置工具，資料保存在本機內嵌 SQLite 資料庫中。它以單個非 root 容器運行，不需要外部資料庫。"
+release_note = "首個 TOS 版本：基於 Docker Hub 官方映像 dzikoysk/reposilite:3.6.8，單容器非 root（UID/GID 1000）運行，Web 介面使用宿主埠 18104，資料保存在 /Volume1/DockerAppData/reposilite/data。首次啟動會產生隨機管理 token 並保存在 initial_admin_password 檔案中。Apache-2.0 原始碼：https://github.com/dzikoysk/reposilite。"
+important = "需要 DockerEngine（應用中心會自動安裝）。首次啟動會產生隨機管理 token，寫入 DockerAppData/reposilite/data/initial_admin_password。使用使用者名稱 admin 和該檔案中的密碼登入，然後在 Console 執行 token-generate admin m 建立永久 token 並保存產生的密鑰。之後如需停用初始 token，刪除 initial_admin_password 並重新啟動容器。介面為純 HTTP，公開到網際網路前請使用 TLS。資料位於 DockerAppData/reposilite/data，請定期備份。上游採用 Apache-2.0，原始碼與授權連結見本倉庫。aarch64 套件僅完成建置與靜態校驗，未做 ARM 實機測試。"
+
+[en-us]
+name = "Reposilite Maven Repository"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite is a lightweight, open-source Maven repository manager. It hosts releases, snapshots and private artifacts, supports Maven, Gradle, SBT and other build tools, and stores data locally in an embedded SQLite database. It runs as a single non-root container and needs no external database."
+release_note = "First TOS release: official Docker Hub image dzikoysk/reposilite:3.6.8, single non-root container (UID/GID 1000), web UI on host port 18104, data under /Volume1/DockerAppData/reposilite/data. A random admin token is generated on first start and stored in initial_admin_password. Apache-2.0 source: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine required, installed automatically by App Center. On first start a random admin token is generated and written to DockerAppData/reposilite/data/initial_admin_password. Sign in with user name admin and the password from that file, then run token-generate admin m in the Console to create a permanent token and keep the generated secret. To disable the bootstrap token later, delete initial_admin_password and restart the container. The web UI is plain HTTP, use TLS before exposing it to the internet. Data lives in DockerAppData/reposilite/data, back it up regularly. Upstream is Apache-2.0, source and license links are in this repository. The aarch64 package is build and static validation only, no ARM hardware test was performed."
+
+[ko-kr]
+name = "Reposilite Maven 저장소"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite는 가벼운 오픈 소스 Maven 저장소 관리자입니다. releases, snapshots 및 비공개 아티팩트를 호스팅하고 Maven, Gradle, SBT 등 빌드 도구를 지원하며 데이터는 내장 SQLite 데이터베이스에 로컬로 저장됩니다. 단일 비루트 컨테이너로 실행되며 외부 데이터베이스가 필요 없습니다."
+release_note = "첫 TOS 릴리스: 공식 Docker Hub 이미지 dzikoysk/reposilite:3.6.8, 비루트 단일 컨테이너(UID/GID 1000), 웹 UI는 호스트 포트 18104 사용, 데이터는 /Volume1/DockerAppData/reposilite/data에 저장. 첫 시작 시 임의의 관리자 토큰이 생성되어 initial_admin_password 파일에 저장됩니다. Apache-2.0 소스: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine이 필요하며 App Center가 자동 설치합니다. 첫 시작 시 임의의 관리자 토큰이 생성되어 DockerAppData/reposilite/data/initial_admin_password에 기록됩니다. 사용자 이름 admin과 해당 파일의 비밀번호로 로그인한 뒤 Console에서 token-generate admin m을 실행해 영구 토큰을 만들고 생성된 비밀 키를 보관하세요. 이후 초기 토큰을 비활성화하려면 initial_admin_password를 삭제하고 컨테이너를 재시작하세요. 웹 UI는 일반 HTTP이므로 인터넷에 노출하기 전에 TLS를 사용하세요. 데이터는 DockerAppData/reposilite/data에 있으며 정기적으로 백업하세요. 업스트림은 Apache-2.0이며 소스와 라이선스 링크는 이 저장소에 있습니다. aarch64 패키지는 빌드와 정적 검증만 수행했으며 ARM 실기 테스트는 하지 않았습니다."
+
+[ja-jp]
+name = "Reposilite Maven リポジトリ"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite は軽量なオープンソースの Maven リポジトリマネージャーです。releases、snapshots、プライベートアーティファクトをホストし、Maven、Gradle、SBT などのビルドツールに対応します。データは組み込み SQLite データベースにローカル保存されます。非 root の単一コンテナで動作し、外部データベースは不要です。"
+release_note = "最初の TOS リリース：公式 Docker Hub イメージ dzikoysk/reposilite:3.6.8、非 root 単一コンテナ（UID/GID 1000）、Web UI はホストポート 18104、データは /Volume1/DockerAppData/reposilite/data に保存。初回起動時にランダムな管理者トークンが生成され initial_admin_password ファイルに保存されます。Apache-2.0 ソース：https://github.com/dzikoysk/reposilite。"
+important = "DockerEngine が必要で、App Center が自動インストールします。初回起動時にランダムな管理者トークンが生成され、DockerAppData/reposilite/data/initial_admin_password に書き込まれます。ユーザー名 admin とこのファイルのパスワードでログインし、Console で token-generate admin m を実行して永続トークンを作成し、生成されたシークレットを保管してください。その後、初期トークンを無効にするには initial_admin_password を削除してコンテナを再起動します。Web UI は平文 HTTP のため、外部公開前に TLS を使用してください。データは DockerAppData/reposilite/data にあります。定期的にバックアップしてください。上流は Apache-2.0 で、ソースとライセンスへのリンクは本リポジトリにあります。aarch64 パッケージはビルドと静的検証のみで、ARM 実機テストは未実施です。"
+
+[de-de]
+name = "Reposilite Maven-Repository"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite ist ein schlanker Open-Source-Maven-Repository-Manager. Er hostet Releases, Snapshots und private Artefakte, unterstützt Maven, Gradle, SBT und andere Build-Tools und speichert Daten lokal in einer eingebetteten SQLite-Datenbank. Er läuft als einzelner Container ohne Root-Rechte und benötigt keine externe Datenbank."
+release_note = "Erste TOS-Version: offizielles Docker-Hub-Image dzikoysk/reposilite:3.6.8, einzelner Container ohne Root-Rechte (UID/GID 1000), Web-UI auf Host-Port 18104, Daten unter /Volume1/DockerAppData/reposilite/data. Beim ersten Start wird ein zufälliges Admin-Token erzeugt und in initial_admin_password gespeichert. Apache-2.0-Quellcode: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine erforderlich, wird vom App Center automatisch installiert. Beim ersten Start wird ein zufälliges Admin-Token erzeugt und in DockerAppData/reposilite/data/initial_admin_password gespeichert. Melden Sie sich mit dem Benutzernamen admin und dem Passwort aus dieser Datei an und führen Sie im Console den Befehl token-generate admin m aus, um ein dauerhaftes Token zu erstellen. Speichern Sie das erzeugte Secret. Um das Bootstrap-Token später zu deaktivieren, löschen Sie initial_admin_password und starten den Container neu. Die Web-Oberfläche verwendet reines HTTP. Vor der Veröffentlichung im Internet TLS verwenden. Daten liegen in DockerAppData/reposilite/data, bitte regelmäßig sichern. Upstream ist Apache-2.0, Quellcode- und Lizenzlinks befinden sich in diesem Repository. Das aarch64-Paket wurde nur gebaut und statisch geprüft, kein ARM-Test auf echter Hardware."
+
+[fr-fr]
+name = "Reposilite Dépôt Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite est un gestionnaire de dépôt Maven léger et open source. Il héberge des releases, des snapshots et des artefacts privés, prend en charge Maven, Gradle, SBT et d'autres outils de build, et stocke les données localement dans une base SQLite intégrée. Il fonctionne dans un seul conteneur non root et ne nécessite aucune base de données externe."
+release_note = "Première version TOS : image officielle Docker Hub dzikoysk/reposilite:3.6.8, conteneur unique non root (UID/GID 1000), interface web sur le port hôte 18104, données dans /Volume1/DockerAppData/reposilite/data. Un jeton admin aléatoire est généré au premier démarrage et enregistré dans initial_admin_password. Source Apache-2.0 : https://github.com/dzikoysk/reposilite."
+important = "DockerEngine requis, installé automatiquement par l'App Center. Au premier démarrage, un jeton admin aléatoire est généré et écrit dans DockerAppData/reposilite/data/initial_admin_password. Connectez-vous avec le nom d'utilisateur admin et le mot de passe de ce fichier, puis exécutez token-generate admin m dans la Console pour créer un jeton permanent et conservez le secret généré. Pour désactiver ensuite le jeton initial, supprimez initial_admin_password et redémarrez le conteneur. L'interface utilise HTTP simple, utilisez TLS avant de l'exposer sur Internet. Les données se trouvent dans DockerAppData/reposilite/data, sauvegardez-les régulièrement. L'amont est sous Apache-2.0, les liens vers le code et la licence figurent dans ce dépôt. Le paquet aarch64 a seulement été compilé et validé statiquement, sans test sur matériel ARM."
+
+[it-it]
+name = "Reposilite Repository Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite è un gestore di repository Maven leggero e open source. Ospita releases, snapshot e artefatti privati, supporta Maven, Gradle, SBT e altri strumenti di build e salva i dati localmente in un database SQLite integrato. Funziona in un unico container non root e non richiede database esterni."
+release_note = "Prima versione TOS: immagine ufficiale Docker Hub dzikoysk/reposilite:3.6.8, container singolo non root (UID/GID 1000), interfaccia web sulla porta host 18104, dati in /Volume1/DockerAppData/reposilite/data. Al primo avvio viene generato un token admin casuale salvato in initial_admin_password. Sorgente Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine richiesto, installato automaticamente dall'App Center. Al primo avvio viene generato un token admin casuale e scritto in DockerAppData/reposilite/data/initial_admin_password. Accedi con il nome utente admin e la password di quel file, quindi esegui token-generate admin m nella Console per creare un token permanente e conserva il segreto generato. Per disattivare in seguito il token iniziale, elimina initial_admin_password e riavvia il container. L'interfaccia usa HTTP semplice, usa TLS prima di esporla su Internet. I dati si trovano in DockerAppData/reposilite/data, esegui backup regolari. L'upstream è Apache-2.0, i link a sorgente e licenza sono in questo repository. Il pacchetto aarch64 è stato solo compilato e validato staticamente, senza test su hardware ARM."
+
+[es-es]
+name = "Reposilite Repositorio Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite es un gestor de repositorios Maven ligero y de código abierto. Aloja releases, snapshots y artefactos privados, admite Maven, Gradle, SBT y otras herramientas de compilación, y guarda los datos localmente en una base de datos SQLite integrada. Se ejecuta en un único contenedor sin root y no necesita una base de datos externa."
+release_note = "Primera versión para TOS: imagen oficial de Docker Hub dzikoysk/reposilite:3.6.8, contenedor único sin root (UID/GID 1000), interfaz web en el puerto de host 18104, datos en /Volume1/DockerAppData/reposilite/data. En el primer arranque se genera un token de administración aleatorio y se guarda en initial_admin_password. Código fuente Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Requiere DockerEngine, que App Center instala automáticamente. En el primer arranque se genera un token de administración aleatorio y se escribe en DockerAppData/reposilite/data/initial_admin_password. Inicia sesión con el usuario admin y la contraseña de ese archivo, luego ejecuta token-generate admin m en la Console para crear un token permanente y guarda el secreto generado. Para desactivar después el token inicial, elimina initial_admin_password y reinicia el contenedor. La interfaz usa HTTP simple, usa TLS antes de exponerla a Internet. Los datos están en DockerAppData/reposilite/data, haz copias de seguridad periódicas. El proyecto original es Apache-2.0 y los enlaces al código y la licencia están en este repositorio. El paquete aarch64 solo se compiló y validó estáticamente, sin pruebas en hardware ARM."
+
+[hu-hu]
+name = "Reposilite Maven tároló"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "A Reposilite egy könnyű, nyílt forráskódú Maven tárolókezelő. Releases, snapshots és privát artefaktumok tárolására szolgál, támogatja a Maven, Gradle, SBT és más build eszközöket, az adatokat pedig helyben, beágyazott SQLite adatbázisban tárolja. Egyetlen nem root konténerben fut, és nem igényel külső adatbázist."
+release_note = "Első TOS kiadás: hivatalos Docker Hub kép dzikoysk/reposilite:3.6.8, egyetlen nem root konténer (UID/GID 1000), webes felület a 18104-es gazdagépen, adatok a /Volume1/DockerAppData/reposilite/data alatt. Az első indításkor véletlen admin token generálódik, amely az initial_admin_password fájlba kerül. Apache-2.0 forrás: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine szükséges, az App Center automatikusan telepíti. Az első indításkor véletlen admin token generálódik, és a DockerAppData/reposilite/data/initial_admin_password fájlba íródik. Jelentkezzen be admin felhasználónévvel és a fájlban lévő jelszóval, majd a Console-ban futtassa a token-generate admin m parancsot egy állandó token létrehozásához, és őrizze meg a generált titkot. A kezdeti token későbbi letiltásához törölje az initial_admin_password fájlt, és indítsa újra a konténert. A webes felület sima HTTP-t használ, internetes közzététel előtt használjon TLS-t. Az adatok a DockerAppData/reposilite/data alatt vannak, készítsen rendszeres biztonsági mentést. A felsőbb projekt Apache-2.0 licencű, a forrás- és licenchivatkozások ebben a tárolóban találhatók. Az aarch64 csomag csak buildelési és statikus ellenőrzésen esett át, ARM hardveres teszt nem történt."
+
+[pl-pl]
+name = "Reposilite Repozytorium Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite to lekkie repozytorium Maven o otwartym kodzie źródłowym. Hostuje wydania, snapshoty i prywatne artefakty, obsługuje Maven, Gradle, SBT i inne narzędzia budowania, a dane przechowuje lokalnie w wbudowanej bazie SQLite. Działa jako pojedynczy kontener bez uprawnień roota i nie wymaga zewnętrznej bazy danych."
+release_note = "Pierwsze wydanie TOS: oficjalny obraz Docker Hub dzikoysk/reposilite:3.6.8, pojedynczy kontener bez roota (UID/GID 1000), interfejs web na porcie hosta 18104, dane w /Volume1/DockerAppData/reposilite/data. Przy pierwszym uruchomieniu generowany jest losowy token administratora i zapisywany w initial_admin_password. Źródło Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Wymagany DockerEngine, instalowany automatycznie przez App Center. Przy pierwszym uruchomieniu generowany jest losowy token administratora i zapisywany w DockerAppData/reposilite/data/initial_admin_password. Zaloguj się jako admin z hasłem z tego pliku, a następnie w konsoli wykonaj token-generate admin m, aby utworzyć trwały token, i zachowaj wygenerowany sekret. Aby później wyłączyć początkowy token, usuń initial_admin_password i uruchom ponownie kontener. Interfejs używa zwykłego HTTP, przed wystawieniem do Internetu użyj TLS. Dane znajdują się w DockerAppData/reposilite/data, rób regularne kopie zapasowe. Projekt źródłowy jest na licencji Apache-2.0, linki do kodu i licencji znajdują się w tym repozytorium. Pakiet aarch64 został tylko zbudowany i sprawdzony statycznie, bez testów na sprzęcie ARM."
+
+[tr-tr]
+name = "Reposilite Maven Deposu"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite hafif ve açık kaynaklı bir Maven depo yöneticisidir. Release, snapshot ve özel yapıtları barındırır, Maven, Gradle, SBT ve diğer derleme araçlarını destekler ve verileri yerel gömülü SQLite veritabanında saklar. Tek bir root olmayan kapsayıcıda çalışır ve harici veritabanı gerektirmez."
+release_note = "İlk TOS sürümü: resmi Docker Hub imajı dzikoysk/reposilite:3.6.8, root olmayan tek kapsayıcı (UID/GID 1000), web arayüzü 18104 ana makine bağlantı noktasında, veriler /Volume1/DockerAppData/reposilite/data altında. İlk başlatmada rastgele bir yönetici belirteci oluşturulur ve initial_admin_password dosyasına yazılır. Apache-2.0 kaynak: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine gerekir ve App Center tarafından otomatik kurulur. İlk başlatmada rastgele bir yönetici belirteci oluşturulur ve DockerAppData/reposilite/data/initial_admin_password dosyasına yazılır. admin kullanıcı adı ve bu dosyadaki parola ile oturum açın, ardından Console içinde token-generate admin m komutunu çalıştırarak kalıcı bir belirteç oluşturun ve üretilen gizli anahtarı saklayın. Başlangıç belirtecini daha sonra devre dışı bırakmak için initial_admin_password dosyasını silin ve kapsayıcıyı yeniden başlatın. Web arayüzü düz HTTP kullanır, internete açmadan önce TLS kullanın. Veriler DockerAppData/reposilite/data altındadır, düzenli yedek alın. Üst proje Apache-2.0 lisanslıdır, kaynak ve lisans bağlantıları bu depoda bulunur. aarch64 paketi yalnızca derlendi ve statik olarak doğrulandı, ARM donanım testi yapılmadı."
+
+[ru-ru]
+name = "Reposilite Maven-репозиторий"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite — лёгкий менеджер Maven-репозиториев с открытым исходным кодом. Он размещает release, snapshot и приватные артефакты, поддерживает Maven, Gradle, SBT и другие инструменты сборки, а данные хранит локально во встроенной базе SQLite. Работает в одном контейнере без root и не требует внешней базы данных."
+release_note = "Первый выпуск TOS: официальный образ Docker Hub dzikoysk/reposilite:3.6.8, один контейнер без root (UID/GID 1000), веб-интерфейс на порту хоста 18104, данные в /Volume1/DockerAppData/reposilite/data. При первом запуске создаётся случайный admin-токен и сохраняется в initial_admin_password. Исходный код Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Требуется DockerEngine, App Center устанавливает его автоматически. При первом запуске создаётся случайный admin-токен и записывается в DockerAppData/reposilite/data/initial_admin_password. Войдите с именем пользователя admin и паролем из этого файла, затем в Console выполните token-generate admin m, чтобы создать постоянный токен, и сохраните сгенерированный секрет. Чтобы позже отключить начальный токен, удалите initial_admin_password и перезапустите контейнер. Веб-интерфейс использует обычный HTTP, перед публикацией в интернете используйте TLS. Данные находятся в DockerAppData/reposilite/data, делайте регулярные резервные копии. Верхний проект распространяется по лицензии Apache-2.0, ссылки на исходники и лицензию есть в этом репозитории. Пакет aarch64 только собран и статически проверен, тест на ARM-оборудовании не выполнялся."
+
+[pt-pt]
+name = "Reposilite Repositório Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite é um gestor de repositórios Maven leve e de código aberto. Aloja releases, snapshots e artefactos privados, suporta Maven, Gradle, SBT e outras ferramentas de compilação, e guarda os dados localmente numa base de dados SQLite incorporada. Funciona num único contentor não root e não necessita de base de dados externa."
+release_note = "Primeira versão TOS: imagem oficial do Docker Hub dzikoysk/reposilite:3.6.8, contentor único não root (UID/GID 1000), interface web na porta do anfitrião 18104, dados em /Volume1/DockerAppData/reposilite/data. No primeiro arranque é gerado um token de administração aleatório, guardado em initial_admin_password. Código-fonte Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Requer DockerEngine, instalado automaticamente pelo App Center. No primeiro arranque é gerado um token de administração aleatório e escrito em DockerAppData/reposilite/data/initial_admin_password. Inicie sessão com o utilizador admin e a palavra-passe desse ficheiro, depois execute token-generate admin m na Console para criar um token permanente e guarde o segredo gerado. Para desativar mais tarde o token inicial, elimine initial_admin_password e reinicie o contentor. A interface usa HTTP simples, use TLS antes de a expor à Internet. Os dados estão em DockerAppData/reposilite/data, faça cópias de segurança regulares. O projeto original é Apache-2.0 e as ligações ao código e à licença estão neste repositório. O pacote aarch64 foi apenas compilado e validado estaticamente, sem testes em hardware ARM."
+
+[cs-cz]
+name = "Reposilite Maven úložiště"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite je lehký správce Maven úložišť s otevřeným zdrojovým kódem. Hostuje release, snapshot a privátní artefakty, podporuje Maven, Gradle, SBT a další nástroje pro sestavování a data ukládá lokálně do vestavěné databáze SQLite. Běží v jediném kontejneru bez rootu a nepotřebuje externí databázi."
+release_note = "První vydání pro TOS: oficiální image Docker Hub dzikoysk/reposilite:3.6.8, jediný kontejner bez rootu (UID/GID 1000), webové rozhraní na portu hostitele 18104, data v /Volume1/DockerAppData/reposilite/data. Při prvním spuštění se vygeneruje náhodný admin token a uloží do initial_admin_password. Zdrojový kód Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Vyžaduje DockerEngine, který App Center nainstaluje automaticky. Při prvním spuštění se vygeneruje náhodný admin token a zapíše do DockerAppData/reposilite/data/initial_admin_password. Přihlaste se uživatelským jménem admin a heslem z tohoto souboru, poté v Console spusťte token-generate admin m pro vytvoření trvalého tokenu a uložte vygenerovaný tajný klíč. Pro pozdější vypnutí počátečního tokenu smažte initial_admin_password a restartujte kontejner. Webové rozhraní používá prosté HTTP, před vystavením do internetu použijte TLS. Data jsou v DockerAppData/reposilite/data, pravidelně zálohujte. Upstream je pod licencí Apache-2.0, odkazy na zdrojový kód a licenci jsou v tomto repozitáři. Balíček aarch64 byl pouze sestaven a staticky ověřen, test na ARM hardwaru neproběhl."
+
+[da-dk]
+name = "Reposilite Maven-lager"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite er en letvægts Maven-lageradministrator med åben kildekode. Den hoster releases, snapshots og private artefakter, understøtter Maven, Gradle, SBT og andre build-værktøjer og gemmer data lokalt i en indbygget SQLite-database. Den kører i en enkelt ikke-root-container og kræver ingen ekstern database."
+release_note = "Første TOS-udgivelse: officielt Docker Hub-image dzikoysk/reposilite:3.6.8, enkelt ikke-root-container (UID/GID 1000), webgrænseflade på værtens port 18104, data i /Volume1/DockerAppData/reposilite/data. Ved første opstart genereres et tilfældigt admin-token og gemmes i initial_admin_password. Apache-2.0-kildekode: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine kræves og installeres automatisk af App Center. Ved første opstart genereres et tilfældigt admin-token og skrives til DockerAppData/reposilite/data/initial_admin_password. Log ind med brugernavnet admin og adgangskoden fra filen, kør derefter token-generate admin m i Console for at oprette et permanent token, og gem den genererede hemmelighed. For at deaktivere det oprindelige token senere, slet initial_admin_password og genstart containeren. Webgrænsefladen bruger almindelig HTTP, brug TLS før den eksponeres på internettet. Data ligger i DockerAppData/reposilite/data, tag regelmæssige sikkerhedskopier. Upstream er Apache-2.0, links til kildekode og licens findes i dette lager. aarch64-pakken er kun bygget og statisk valideret, ingen ARM-hardwaretest blev udført."
+
+[nl-nl]
+name = "Reposilite Maven-repository"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite is een lichtgewicht open-source Maven-repositorybeheerder. Het host releases, snapshots en privé-artefacten, ondersteunt Maven, Gradle, SBT en andere buildtools en slaat gegevens lokaal op in een ingebouwde SQLite-database. Het draait in één niet-rootcontainer en heeft geen externe database nodig."
+release_note = "Eerste TOS-versie: officiële Docker Hub-image dzikoysk/reposilite:3.6.8, één niet-rootcontainer (UID/GID 1000), webinterface op hostpoort 18104, gegevens in /Volume1/DockerAppData/reposilite/data. Bij de eerste start wordt een willekeurig admin-token gegenereerd en opgeslagen in initial_admin_password. Apache-2.0-broncode: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine vereist, wordt automatisch door App Center geïnstalleerd. Bij de eerste start wordt een willekeurig admin-token gegenereerd en naar DockerAppData/reposilite/data/initial_admin_password geschreven. Log in met gebruikersnaam admin en het wachtwoord uit dat bestand, voer daarna token-generate admin m uit in de Console om een permanent token te maken en bewaar het gegenereerde geheim. Om het initiële token later uit te schakelen, verwijdert u initial_admin_password en herstart u de container. De webinterface gebruikt gewoon HTTP, gebruik TLS voordat u deze op internet zet. Gegevens staan in DockerAppData/reposilite/data, maak regelmatig back-ups. Upstream is Apache-2.0, links naar broncode en licentie staan in deze repository. Het aarch64-pakket is alleen gebouwd en statisch gevalideerd, er is geen ARM-hardwaretest uitgevoerd."
+
+[nb-no]
+name = "Reposilite Maven-repositorium"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite er en lettvekts Maven-repositoriumshåndterer med åpen kildekode. Den hoster releases, snapshots og private artefakter, støtter Maven, Gradle, SBT og andre byggeverktøy, og lagrer data lokalt i en innebygd SQLite-database. Den kjører i én ikke-root-container og trenger ingen ekstern database."
+release_note = "Første TOS-utgivelse: offisielt Docker Hub-bilde dzikoysk/reposilite:3.6.8, én ikke-root-container (UID/GID 1000), webgrensesnitt på vertsport 18104, data i /Volume1/DockerAppData/reposilite/data. Ved første oppstart genereres et tilfeldig admin-token og lagres i initial_admin_password. Apache-2.0-kildekode: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine kreves og installeres automatisk av App Center. Ved første oppstart genereres et tilfeldig admin-token og skrives til DockerAppData/reposilite/data/initial_admin_password. Logg inn med brukernavnet admin og passordet fra filen, kjør deretter token-generate admin m i Console for å lage et permanent token, og ta vare på den genererte hemmeligheten. For å deaktivere det opprinnelige tokenet senere, slett initial_admin_password og start containeren på nytt. Webgrensesnittet bruker vanlig HTTP, bruk TLS før det eksponeres på internett. Data ligger i DockerAppData/reposilite/data, ta regelmessige sikkerhetskopier. Oppstrøms er Apache-2.0, lenker til kildekode og lisens finnes i dette repositoriet. aarch64-pakken er bare bygget og statisk validert, ingen ARM-maskinvaretest ble utført."
+
+[sv-se]
+name = "Reposilite Maven-förråd"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite är en lättviktshanterare för Maven-förråd med öppen källkod. Den lagrar releases, snapshots och privata artefakter, stöder Maven, Gradle, SBT och andra byggverktyg och sparar data lokalt i en inbyggd SQLite-databas. Den körs i en enda icke-rootcontainer och kräver ingen extern databas."
+release_note = "Första TOS-versionen: officiell Docker Hub-avbild dzikoysk/reposilite:3.6.8, en enda icke-rootcontainer (UID/GID 1000), webbgränssnitt på värdport 18104, data i /Volume1/DockerAppData/reposilite/data. Vid första starten genereras en slumpmässig admin-token som sparas i initial_admin_password. Apache-2.0-källkod: https://github.com/dzikoysk/reposilite."
+important = "DockerEngine krävs och installeras automatiskt av App Center. Vid första starten genereras en slumpmässig admin-token och skrivs till DockerAppData/reposilite/data/initial_admin_password. Logga in med användarnamnet admin och lösenordet från filen, kör sedan token-generate admin m i Console för att skapa en permanent token och spara den genererade hemligheten. För att senare inaktivera den ursprungliga token, radera initial_admin_password och starta om containern. Webbgränssnittet använder vanlig HTTP, använd TLS innan det exponeras mot internet. Data ligger i DockerAppData/reposilite/data, säkerhetskopiera regelbundet. Uppströms är Apache-2.0, länkar till källkod och licens finns i detta förråd. aarch64-paketet är endast byggt och statiskt validerat, inget ARM-hårdvarutest utfördes."
+
+[el-gr]
+name = "Reposilite Αποθετήριο Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Το Reposilite είναι ένας ελαφρύς διαχειριστής αποθετηρίων Maven ανοιχτού κώδικα. Φιλοξενεί releases, snapshots και ιδιωτικά artifacts, υποστηρίζει Maven, Gradle, SBT και άλλα εργαλεία build, και αποθηκεύει τα δεδομένα τοπικά σε ενσωματωμένη βάση SQLite. Εκτελείται σε ένα μόνο container χωρίς root και δεν απαιτεί εξωτερική βάση δεδομένων."
+release_note = "Πρώτη έκδοση TOS: επίσημη εικόνα Docker Hub dzikoysk/reposilite:3.6.8, ένα container χωρίς root (UID/GID 1000), web interface στη θύρα host 18104, δεδομένα στο /Volume1/DockerAppData/reposilite/data. Κατά την πρώτη εκκίνηση δημιουργείται τυχαίο admin token και αποθηκεύεται στο initial_admin_password. Πηγαίος κώδικας Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Απαιτείται DockerEngine και εγκαθίσταται αυτόματα από το App Center. Κατά την πρώτη εκκίνηση δημιουργείται τυχαίο admin token και γράφεται στο DockerAppData/reposilite/data/initial_admin_password. Συνδεθείτε με όνομα χρήστη admin και τον κωδικό από αυτό το αρχείο, έπειτα εκτελέστε token-generate admin m στην Console για να δημιουργήσετε μόνιμο token και κρατήστε το μυστικό που παράγεται. Για να απενεργοποιήσετε αργότερα το αρχικό token, διαγράψτε το initial_admin_password και επανεκκινήστε το container. Το web interface χρησιμοποιεί απλό HTTP, χρησιμοποιήστε TLS πριν το εκθέσετε στο διαδίκτυο. Τα δεδομένα βρίσκονται στο DockerAppData/reposilite/data, κάντε τακτικά αντίγραφα ασφαλείας. Το upstream είναι Apache-2.0 και οι σύνδεσμοι πηγαίου κώδικα και άδειας βρίσκονται σε αυτό το αποθετήριο. Το πακέτο aarch64 μόνο χτίστηκε και επικυρώθηκε στατικά, δεν έγινε δοκιμή σε υλικό ARM."
+
+[ro-ro]
+name = "Reposilite Depozit Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite este un manager de depozite Maven ușor și open source. Găzduiește releases, snapshots și artefacte private, acceptă Maven, Gradle, SBT și alte instrumente de build și stochează datele local într-o bază de date SQLite încorporată. Rulează într-un singur container non-root și nu necesită o bază de date externă."
+release_note = "Prima versiune TOS: imagine oficială Docker Hub dzikoysk/reposilite:3.6.8, container unic non-root (UID/GID 1000), interfață web pe portul gazdă 18104, date în /Volume1/DockerAppData/reposilite/data. La prima pornire se generează un token admin aleatoriu, salvat în initial_admin_password. Sursă Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Necesită DockerEngine, instalat automat de App Center. La prima pornire se generează un token admin aleatoriu și se scrie în DockerAppData/reposilite/data/initial_admin_password. Autentificați-vă cu utilizatorul admin și parola din acel fișier, apoi rulați token-generate admin m în Console pentru a crea un token permanent și păstrați secretul generat. Pentru a dezactiva ulterior tokenul inițial, ștergeți initial_admin_password și reporniți containerul. Interfața web folosește HTTP simplu, utilizați TLS înainte de expunerea la internet. Datele se află în DockerAppData/reposilite/data, faceți copii de siguranță regulate. Upstream este Apache-2.0, linkurile către sursă și licență sunt în acest depozit. Pachetul aarch64 a fost doar compilat și validat static, fără test pe hardware ARM."
+
+[th-th]
+name = "Reposilite คลัง Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite เป็นตัวจัดการคลัง Maven แบบโอเพนซอร์สน้ำหนักเบา รองรับการโฮสต์ releases, snapshots และ artifacts ส่วนตัว รองรับ Maven, Gradle, SBT และเครื่องมือ build อื่น ๆ และเก็บข้อมูลไว้ในฐานข้อมูล SQLite ที่ฝังอยู่ในเครื่อง ทำงานในคอนเทนเนอร์เดียวแบบไม่ใช้ root และไม่ต้องใช้ฐานข้อมูลภายนอก"
+release_note = "เวอร์ชัน TOS แรก: อิมเมจ Docker Hub อย่างเป็นทางการ dzikoysk/reposilite:3.6.8 คอนเทนเนอร์เดียวแบบไม่ใช้ root (UID/GID 1000) เว็บ UI ใช้พอร์ตโฮสต์ 18104 ข้อมูลอยู่ที่ /Volume1/DockerAppData/reposilite/data ในการเริ่มครั้งแรกจะสร้าง admin token แบบสุ่มและบันทึกไว้ใน initial_admin_password ซอร์สโค้ด Apache-2.0: https://github.com/dzikoysk/reposilite"
+important = "ต้องใช้ DockerEngine ซึ่ง App Center จะติดตั้งให้อัตโนมัติ ในการเริ่มครั้งแรกจะสร้าง admin token แบบสุ่มและเขียนลงใน DockerAppData/reposilite/data/initial_admin_password เข้าสู่ระบบด้วยชื่อผู้ใช้ admin และรหัสผ่านจากไฟล์นั้น จากนั้นรัน token-generate admin m ใน Console เพื่อสร้าง token ถาวรและเก็บ secret ที่สร้างขึ้น หากต้องการปิดใช้งาน token เริ่มต้นภายหลัง ให้ลบ initial_admin_password แล้วรีสตาร์ตคอนเทนเนอร์ เว็บ UI ใช้ HTTP ธรรมดา ควรใช้ TLS ก่อนเปิดสู่อินเทอร์เน็ต ข้อมูลอยู่ใน DockerAppData/reposilite/data ควรสำรองข้อมูลเป็นประจำ อัปสตรีมใช้ Apache-2.0 ลิงก์ซอร์สโค้ดและใบอนุญาตอยู่ในรีโปนี้ แพ็กเกจ aarch64 ผ่านการ build และตรวจสอบแบบสแตติกเท่านั้น ไม่ได้ทดสอบบนฮาร์ดแวร์ ARM"
+
+[vi-vn]
+name = "Reposilite Kho Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite là trình quản lý kho Maven nhẹ và mã nguồn mở. Nó lưu trữ releases, snapshots và các artifact riêng tư, hỗ trợ Maven, Gradle, SBT và các công cụ build khác, đồng thời lưu dữ liệu cục bộ trong cơ sở dữ liệu SQLite tích hợp. Nó chạy trong một container duy nhất không phải root và không cần cơ sở dữ liệu bên ngoài."
+release_note = "Bản phát hành TOS đầu tiên: image chính thức trên Docker Hub dzikoysk/reposilite:3.6.8, container đơn không root (UID/GID 1000), giao diện web trên cổng máy chủ 18104, dữ liệu tại /Volume1/DockerAppData/reposilite/data. Lần khởi động đầu tiên sẽ tạo admin token ngẫu nhiên và lưu vào initial_admin_password. Mã nguồn Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Cần DockerEngine và App Center sẽ tự động cài đặt. Lần khởi động đầu tiên sẽ tạo admin token ngẫu nhiên và ghi vào DockerAppData/reposilite/data/initial_admin_password. Đăng nhập bằng tên người dùng admin và mật khẩu trong tệp đó, sau đó chạy token-generate admin m trong Console để tạo token vĩnh viễn và lưu secret được tạo. Để tắt token khởi tạo sau này, hãy xóa initial_admin_password và khởi động lại container. Giao diện web dùng HTTP thường, hãy dùng TLS trước khi đưa ra Internet. Dữ liệu nằm trong DockerAppData/reposilite/data, hãy sao lưu định kỳ. Dự án gốc dùng Apache-2.0, liên kết mã nguồn và giấy phép có trong kho này. Gói aarch64 chỉ được build và kiểm tra tĩnh, chưa kiểm thử trên phần cứng ARM."
+
+[id-id]
+name = "Reposilite Repositori Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite adalah pengelola repositori Maven ringan dan open source. Ia meng-host releases, snapshots, dan artefak privat, mendukung Maven, Gradle, SBT, dan alat build lain, serta menyimpan data secara lokal dalam basis data SQLite bawaan. Berjalan dalam satu kontainer non-root dan tidak memerlukan basis data eksternal."
+release_note = "Rilis TOS pertama: image resmi Docker Hub dzikoysk/reposilite:3.6.8, kontainer tunggal non-root (UID/GID 1000), antarmuka web pada port host 18104, data di /Volume1/DockerAppData/reposilite/data. Saat mulai pertama kali, token admin acak dibuat dan disimpan dalam initial_admin_password. Sumber Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "Memerlukan DockerEngine dan App Center akan menginstalnya secara otomatis. Saat mulai pertama kali, token admin acak dibuat dan ditulis ke DockerAppData/reposilite/data/initial_admin_password. Masuk dengan nama pengguna admin dan kata sandi dari file tersebut, lalu jalankan token-generate admin m di Console untuk membuat token permanen dan simpan secret yang dihasilkan. Untuk menonaktifkan token awal nanti, hapus initial_admin_password dan mulai ulang kontainer. Antarmuka web menggunakan HTTP biasa, gunakan TLS sebelum diekspos ke internet. Data berada di DockerAppData/reposilite/data, lakukan pencadangan secara berkala. Proyek hulu berlisensi Apache-2.0, tautan sumber dan lisensi ada di repositori ini. Paket aarch64 hanya dibangun dan divalidasi secara statis, tanpa pengujian perangkat keras ARM."
+
+[ar-sa]
+name = "Reposilite مستودع Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite هو مدير مستودعات Maven خفيف ومفتوح المصدر. يستضيف الإصدارات واللقطات والتحف الخاصة، ويدعم Maven وGradle وSBT وأدوات البناء الأخرى، ويخزن البيانات محلياً في قاعدة بيانات SQLite مدمجة. يعمل في حاوية واحدة بدون root ولا يحتاج إلى قاعدة بيانات خارجية."
+release_note = "أول إصدار TOS: صورة Docker Hub الرسمية dzikoysk/reposilite:3.6.8، حاوية واحدة بدون root (UID/GID 1000)، واجهة الويب على منفذ المضيف 18104، البيانات في /Volume1/DockerAppData/reposilite/data. عند أول تشغيل يتم إنشاء رمز إدارة عشوائي وحفظه في initial_admin_password. المصدر Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "يتطلب DockerEngine ويقوم App Center بتثبيته تلقائياً. عند أول تشغيل يتم إنشاء رمز إدارة عشوائي وكتابته في DockerAppData/reposilite/data/initial_admin_password. سجّل الدخول باسم المستخدم admin وكلمة المرور من ذلك الملف، ثم نفّذ token-generate admin m في Console لإنشاء رمز دائم واحفظ السر الذي تم إنشاؤه. لإيقاف الرمز الأولي لاحقاً، احذف initial_admin_password وأعد تشغيل الحاوية. تستخدم واجهة الويب HTTP عاديًا، استخدم TLS قبل عرضها على الإنترنت. توجد البيانات في DockerAppData/reposilite/data، فاحتفظ بنسخ احتياطية منتظمة. المشروع الأصلي مرخص بموجب Apache-2.0 وروابط المصدر والترخيص موجودة في هذا المستودع. حزمة aarch64 تم بناؤها والتحقق منها بشكل ثابت فقط، ولم يتم إجراء اختبار على أجهزة ARM."
+
+[he-il]
+name = "Reposilite מאגר Maven"
+auth = "Lesmor"
+version = "3.6.8-1"
+descript = "Reposilite הוא מנהל מאגרי Maven קל בקוד פתוח. הוא מארח releases, snapshots וחפצי אמנות פרטיים, תומך ב-Maven, Gradle, SBT וכלי בנייה נוספים, ושומר את הנתונים מקומית במסד נתונים SQLite מוטמע. הוא פועל במכל יחיד ללא root ואינו זקוק למסד נתונים חיצוני."
+release_note = "מהדורת TOS ראשונה: תמונת Docker Hub רשמית dzikoysk/reposilite:3.6.8, מכל יחיד ללא root (UID/GID 1000), ממשק האינטרנט בפורט המארח 18104, הנתונים ב-/Volume1/DockerAppData/reposilite/data. בהפעלה הראשונה נוצר אסימון ניהול אקראי ונשמר ב-initial_admin_password. קוד מקור Apache-2.0: https://github.com/dzikoysk/reposilite."
+important = "נדרש DockerEngine ו-App Center מתקין אותו אוטומטית. בהפעלה הראשונה נוצר אסימון ניהול אקראי ונכתב ל-DockerAppData/reposilite/data/initial_admin_password. התחבר עם שם המשתמש admin והסיסמה מהקובץ הזה, ולאחר מכן הרץ token-generate admin m ב-Console כדי ליצור אסימון קבוע ושמור את הסוד שנוצר. כדי להשבית את האסימון הראשוני מאוחר יותר, מחק את initial_admin_password והפעל מחדש את המכל. ממשק האינטרנט משתמש ב-HTTP רגיל, השתמש ב-TLS לפני חשיפתו לאינטרנט. הנתונים נמצאים ב-DockerAppData/reposilite/data, בצע גיבויים קבועים. הפרויקט העליון ברישיון Apache-2.0 וקישורי המקור והרישיון נמצאים במאגר זה. חבילת aarch64 נבנתה ואומתה סטטית בלבד, לא בוצע מבחן חומרת ARM."

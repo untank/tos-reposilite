@@ -1,0 +1,46 @@
+services:
+  reposilite:
+    image: dzikoysk/reposilite:3.6.8
+    container_name: reposilite
+    restart: unless-stopped
+    user: "1000:1000"
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -e
+        PASS_FILE=/app/data/initial_admin_password
+        MARKER=/app/data/.bootstrap_initialized
+        if [ ! -f "$$MARKER" ]; then
+          umask 077
+          tr -dc 'A-Za-z0-9' < /dev/urandom | head -c 24 > "$$PASS_FILE"
+          : > "$$MARKER"
+        fi
+        if [ -s "$$PASS_FILE" ]; then
+          export REPOSILITE_OPTS="--token admin:$$(cat $$PASS_FILE) $$REPOSILITE_OPTS"
+        fi
+        exec /app/entrypoint.sh
+    ports:
+      - "18104:8080"
+    environment:
+      - "TZ=Asia/Shanghai"
+      - "JAVA_OPTS=-Dtinylog.writerFile.file=/app/data/log_{date}.txt -Dtinylog.writerFile.latest=/app/data/latest.log -Xmx512m"
+    volumes:
+      - "/Volume1/DockerAppData/reposilite/data:/app/data"
+    security_opt:
+      - "no-new-privileges:true"
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8080/api/status/health || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18104
+    protocol: http
